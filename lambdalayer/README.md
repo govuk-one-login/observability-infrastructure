@@ -52,14 +52,25 @@ Due to being on the Enterprise Support plan, the following layer versions are cu
 
 New versions are made available on the 3rd of each month.
 
+### Layer ARNs
+Due to being on the Enterprise Support plan, the following layer versions are currently supported.
+
+New versions are made available on the 3rd of each month.
+
+#### AWS Lambda Code Signing Configuration
+Starting from `1.349`, published layers preserve **Dynatrace's upstream AWS Signer signature** instead of being re-signed internally. If your Lambda function enforces a Code Signing Configuration (`UntrustedArtifactOnDeployment: Enforce`), add Dynatrace's `eu-west-2` `SigningProfileVersionArn` to `AllowedPublishers`:
+
+```text
+arn:aws:signer:eu-west-2:585768157899:/signing-profiles/dt_agent_tab_lambda_signer_eu_west_2/64Mykn4z8r
+
 | Layer Version  | Layer Runtime   | Layer Architecture | Layer Type  | Layer ARNs  	                                                                                                       |
 |--------------- |---------------- |------------------- |------------ |--------------------------------------------------------------------------------------------------------------------- |
-| 1.349          | NODEJS_LAYER    | x86                | Latest      | arn:aws:lambda:eu-west-2:216552277552:layer:Dynatrace_OneAgent_1_349_136_20261202-191728_with_collector_nodejs_x86:1  | 
-|                | NODEJS_LAYER    | ARM                | Latest      | arn:aws:lambda:eu-west-2:216552277552:layer:Dynatrace_OneAgent_1_349_136_20261202-191728_with_collector_nodejs_arm:1  |
-|                | JAVA_LAYER      | x86                | Latest      | arn:aws:lambda:eu-west-2:216552277552:layer:Dynatrace_OneAgent_1_349_136_20261202-191728_with_collector_java_x86:1    |
-|                | JAVA_LAYER      | ARM                | Latest      | arn:aws:lambda:eu-west-2:216552277552:layer:Dynatrace_OneAgent_1_349_136_20261202-191728_with_collector_java_arm:1    | 
-|                | PYTHON_LAYER    | x86                | Latest      | arn:aws:lambda:eu-west-2:216552277552:layer:Dynatrace_OneAgent_1_349_136_20261202-191728_with_collector_python_x86:1  |
-|                | PYTHON_LAYER    | ARM                | Latest      | arn:aws:lambda:eu-west-2:216552277552:layer:Dynatrace_OneAgent_1_349_136_20261202-191728_with_collector_python_arm:1  |
+| 1.349          | NODEJS_LAYER    | x86                | Latest      | arn:aws:lambda:eu-west-2:216552277552:layer:Dynatrace_OneAgent_1_349_136_20261202-191728_with_collector_nodejs_x86:2  | 
+|                | NODEJS_LAYER    | ARM                | Latest      | arn:aws:lambda:eu-west-2:216552277552:layer:Dynatrace_OneAgent_1_349_136_20261202-191728_with_collector_nodejs_arm:2  |
+|                | JAVA_LAYER      | x86                | Latest      | arn:aws:lambda:eu-west-2:216552277552:layer:Dynatrace_OneAgent_1_349_136_20261202-191728_with_collector_java_x86:2    |
+|                | JAVA_LAYER      | ARM                | Latest      | arn:aws:lambda:eu-west-2:216552277552:layer:Dynatrace_OneAgent_1_349_136_20261202-191728_with_collector_java_arm:2    | 
+|                | PYTHON_LAYER    | x86                | Latest      | arn:aws:lambda:eu-west-2:216552277552:layer:Dynatrace_OneAgent_1_349_136_20261202-191728_with_collector_python_x86:2  |
+|                | PYTHON_LAYER    | ARM                | Latest      | arn:aws:lambda:eu-west-2:216552277552:layer:Dynatrace_OneAgent_1_349_136_20261202-191728_with_collector_python_arm:2  |
 | 1.339          | NODEJS_LAYER    | x86                | Latest      | arn:aws:lambda:eu-west-2:216552277552:layer:Dynatrace_OneAgent_1_339_70_20260702-174000_with_collector_nodejs_x86:1  | 
 |                | NODEJS_LAYER    | ARM                | Latest      | arn:aws:lambda:eu-west-2:216552277552:layer:Dynatrace_OneAgent_1_339_70_20260702-174000_with_collector_nodejs_arm:1  |
 |                | JAVA_LAYER      | x86                | Latest      | arn:aws:lambda:eu-west-2:216552277552:layer:Dynatrace_OneAgent_1_339_70_20260702-174000_with_collector_java_x86:1    |
