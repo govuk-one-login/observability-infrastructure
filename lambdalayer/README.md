@@ -62,6 +62,7 @@ Starting from `1.349`, published layers preserve **Dynatrace's upstream AWS Sign
 
 ```text
 arn:aws:signer:eu-west-2:585768157899:/signing-profiles/dt_agent_tab_lambda_signer_eu_west_2/64Mykn4z8r
+```
 
 | Layer Version  | Layer Runtime   | Layer Architecture | Layer Type  | Layer ARNs  	                                                                                                       |
 |--------------- |---------------- |------------------- |------------ |--------------------------------------------------------------------------------------------------------------------- |
